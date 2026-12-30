@@ -1,0 +1,109 @@
+{
+  "problem": 1052,
+  "title": "Unitary perfect numbers: partial structural results",
+  "claim_type": "PARTIAL",
+  "finiteness_conjecture_status": "open; not addressed",
+  "lean_files": [
+    "UnitaryPerfect.lean",
+    "UnitaryPerfect/Basic.lean",
+    "UnitaryPerfect/Product.lean",
+    "UnitaryPerfect/Structure.lean",
+    "UnitaryPerfect/Examples.lean",
+    "Audit.lean"
+  ],
+  "python_verifiers": [],
+  "theorems": {
+    "UnitaryPerfect.lean": [],
+    "UnitaryPerfect/Basic.lean": [
+      "Erdos1052.mem_unitaryDivisors",
+      "Erdos1052.mem_unitaryDivisors_iff_exists",
+      "Erdos1052.self_mem_unitaryDivisors",
+      "Erdos1052.properUnitaryDivisors_eq_erase",
+      "Erdos1052.sigmaStar_eq_sum_proper_add",
+      "Erdos1052.isUnitaryPerfect_iff_sigmaStar"
+    ],
+    "UnitaryPerfect/Product.lean": [
+      "Erdos1052.prime_pow_dvd_or_of_coprime",
+      "Erdos1052.unitaryDivisors_prime_pow_mul",
+      "Erdos1052.sigmaStar_prime_pow_mul",
+      "Erdos1052.sigmaStar_one",
+      "Erdos1052.sigmaStar_prime_pow",
+      "Erdos1052.sigmaStar_prime",
+      "Erdos1052.sigmaStar_eq_prod",
+      "Erdos1052.prod_blocks_eq_self",
+      "Erdos1052.isUnitaryPerfect_iff_prod"
+    ],
+    "UnitaryPerfect/Structure.lean": [
+      "Erdos1052.not_isUnitaryPerfect_one",
+      "Erdos1052.not_isUnitaryPerfect_prime_pow",
+      "Erdos1052.two_block_mul_eq_six",
+      "Erdos1052.prod_eq_six_of_card_le_two",
+      "Erdos1052.two_le_block",
+      "Erdos1052.IsUnitaryPerfect.eq_six_of_card_primeFactors_le_two",
+      "Erdos1052.isUnitaryPerfect_and_card_le_two_iff",
+      "Erdos1052.two_dvd_one_add_block",
+      "Erdos1052.two_pow_card_dvd_prod",
+      "Erdos1052.two_pow_card_erase_two_dvd_sigmaStar",
+      "Erdos1052.IsUnitaryPerfect.two_pow_dvd",
+      "Erdos1052.IsUnitaryPerfect.even",
+      "Erdos1052.not_isUnitaryPerfect_of_odd",
+      "Erdos1052.IsUnitaryPerfect.card_primeFactors_le",
+      "Erdos1052.IsUnitaryPerfect.sum_factorization_two_eq",
+      "Erdos1052.sum_factorization_le_of_prod_dvd",
+      "Erdos1052.IsUnitaryPerfect.sum_factorization_eq",
+      "Erdos1052.IsUnitaryPerfect.sum_factorization_le",
+      "Erdos1052.IsUnitaryPerfect.dvd_of_dvd_one_add_block"
+    ],
+    "UnitaryPerfect/Examples.lean": [
+      "Erdos1052.sigmaStar_6",
+      "Erdos1052.sigmaStar_60",
+      "Erdos1052.sigmaStar_90",
+      "Erdos1052.sigmaStar_87360",
+      "Erdos1052.isUnitaryPerfect_6",
+      "Erdos1052.isUnitaryPerfect_60",
+      "Erdos1052.isUnitaryPerfect_90",
+      "Erdos1052.isUnitaryPerfect_87360"
+    ]
+  },
+  "verification": {
+    "lean": "4.37.1",
+    "mathlib_rev": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "command": "./audit.sh",
+    "build_command": "rm -rf .lake/build && lake build",
+    "lake_build_exit_status": 0,
+    "axiom_audit_exit_status": 0,
+    "theorems_audited": 42,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "cold-audit.log",
+    "note": "Own modules rebuilt from scratch; prebuilt mathlib reused through a local symlink. Fresh dependency download not tested.",
+    "source_scan": "clean (sorry, admit, native_decide, axiom, unsafe, InternalOracle, implemented_by, extern)"
+  },
+  "scope": "Divisor-level definition, Euler product, examples 6, 60, 90, 87360, evenness, omega<=2 classification, omega<=v2+2, exact q-adic balance for every q, subset valuation budget, odd-prime support of block successors.",
+  "exclusions": [
+    "finiteness of unitary perfect numbers",
+    "classification by v2(n) (known in the literature, not proved here)",
+    "the fifth known example 146361946186458562560000",
+    "any novelty or improvement over published bounds"
+  ],
+  "sha256": {
+    "UnitaryPerfect.lean": "09bbf901539ea758fcdbd235c24c6d792c20fd0e4180bf264efa41470b76cbc8",
+    "UnitaryPerfect/Basic.lean": "0123394f3b0e2494df38c76cec931f2e3096259091dda555f78ad3c7abc4bd5a",
+    "UnitaryPerfect/Product.lean": "9bbe0446a0ee83002bf21988e47ffe970d72eba215e169d47551c1ab80baaa93",
+    "UnitaryPerfect/Structure.lean": "beb348ed1cc13480aebd10a22b4b013b872c236d5c6001309f65e9128d51e8e5",
+    "UnitaryPerfect/Examples.lean": "cc67d8cdf8849c399bf56f9e83b6866fa286e640b650e2a40762c6d296ef6367",
+    "Audit.lean": "65f9e97e592f10480d06cd8e02dcd1e4c5162c9bd3439887a8d54a8608be9064",
+    "audit.sh": "1c228d478fd9bb90dde6d69953a64a7e4d4b2b71e864a19be7910c779bfab769",
+    "lakefile.toml": "01f09a1b92b9cf2de6e8a2d79c2eedc0fbbe842dd09cdc1f4951b012c7abade7",
+    "lake-manifest.json": "d616faacaa29204665a0f14df0eea952eb44e0f4d7bd6e40a67bf4f9a1578e31",
+    "lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+    ".gitignore": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3",
+    "cold-audit.log": "360741e64875d4e1decedbe6f6e2a4626c2330a235b89dc67f198e70aa7dc7d9",
+    "README.md": "db646c7d647b7838b7b88d69823afe69d90170dd2d024f937509f8713559cb48",
+    "AUDIT_BRIDGE.md": "dec282c46f8fae84a4f3d66a30952b29c74cec16f4b880cc0af28f31483b6746"
+  },
+  "python_certificate_checks": "none"
+}

@@ -1,0 +1,12 @@
+name = "UnitaryPerfect"
+version = "0.1.0"
+defaultTargets = ["UnitaryPerfect"]
+moreLeanArgs = ["-M", "3072"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "UnitaryPerfect"
